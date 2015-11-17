@@ -1,3 +1,5 @@
+
+***
 This is an example which shows how to compile project sources.
 
 In **win** you need to do next steps:
@@ -10,3 +12,4 @@ public class YourClassImplementation {
         System.load("..\\EV3USBConnect\\build\\classes\\cpp\\EV3USBConnect.dll");
     }
 }
+***
